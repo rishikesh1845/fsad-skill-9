@@ -1,0 +1,8 @@
+com/university/studentapi/payload/ErrorResponse.class
+com/university/studentapi/model/Student.class
+com/university/studentapi/exception/StudentNotFoundException.class
+com/university/studentapi/exception/GlobalExceptionHandler.class
+com/university/studentapi/service/StudentService.class
+com/university/studentapi/StudentApiApplication.class
+com/university/studentapi/controller/StudentController.class
+com/university/studentapi/exception/InvalidInputException.class
